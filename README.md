@@ -2,10 +2,11 @@
 # College Event Management Website
 
 **Student Name:** Sulochana  
-**Branch:** CSE (AI & ML)  
+**Branch:** CSE (AI & ML) 
+**Roll no:** 26000883
 **College:** DR. RVR NRIIT DTBU  
 **Project:** ABL-2 Mini Project
-**Roll no:** 26000883
+ 
 
 **Technologies Used:** HTML, CSS
 
